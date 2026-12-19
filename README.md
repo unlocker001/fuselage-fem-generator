@@ -48,7 +48,7 @@ A default configuration produces a mesh of about 1 400 nodes and 3 500 elements
 ## Installation
 
 ```bash
-git clone https://github.com/<your-username>/fuselage-fem-generator.git
+git clone https://github.com/unlocker001/fuselage-fem-generator.git
 cd fuselage-fem-generator
 python -m venv .venv
 .venv\Scripts\activate          # Windows
